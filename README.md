@@ -43,7 +43,7 @@ The tag is appended in the wallet client that sends every transaction, before th
 
 ## Onchain records
 
-- Textile FX conversions: [LINKS] (not run yet — needs faucet USDT confirmed + explicit yes)
+- Textile FX conversions: https://celoscan.io/tx/0xe64a53cd67b19cfb657d08863865f442f33e3c8bad8fc42b37edfe4f3877b7f2 (1.00 USDT -> 1,460.07 cNGN, block 84666175, tag celo_3f280d78c303 verified on the tx; RFQ rfq_ZFsvNSjGlCVj9y3Y, fee 199 atomic USDT; USDT approval https://celoscan.io/tx/0xc2837a62822bbd817cbd19efe76f3f35717b4ad580c03552e09ae60612100dd8, block 84666172)
 - cNGN payouts: [LINKS] (not run yet — needs explicit yes at the time)
 - ERC-8004 registration: https://celoscan.io/tx/0xc03859aee46e97e75b6cde153bac226f9fd2e61483fd639bd15cf19133162cfe (agent ID 10293, block 84664587; also searchable on 8004scan.org)
 
