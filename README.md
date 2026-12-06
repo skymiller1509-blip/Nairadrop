@@ -51,6 +51,9 @@ The tag is appended in the wallet client that sends every transaction, before th
 
 Lilian — 0x42df9fcc062a73efed312ab4d313993249334014 — freelancer friend outside the team, confirmed 6 Dec 2026. Paid 1,460.07 cNGN on 6 Dec 2026 (tx https://celoscan.io/tx/0x86bf92bc79e13f42e1ddc227920d4d762b0c3c894f2d5e1654a3b478f00ddf2b, block 84666608).
 
+
+Demo video: https://www.youtube.com/watch?v=eMNbDlPHWj0 (2:30, Public, English captions)
+
 ## Built during the hackathon
 
 All code written from 20 Nov 2026.
