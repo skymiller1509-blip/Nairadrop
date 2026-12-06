@@ -23,7 +23,7 @@ Foreign clients pay in dollars. Nigerian freelancers need naira. Wires and platf
 | Item | Address |
 | --- | --- |
 | USD₮ | 0x48065fbBE25f71C9282ddf5e1cD6D6A887483D5e |
-| cNGN | 0xF6829D7393dAe24509eb1E52e8e572e2E271a4f |
+| cNGN | 0xF6829D7393dAe24509eb1E52ee8e572e2E271a4f |
 | Textile LimitOrderReactor | 0xa9AA0a64769cBed4d3B1Ceb4Df01CdE915C235b3 |
 
 ## Attribution
